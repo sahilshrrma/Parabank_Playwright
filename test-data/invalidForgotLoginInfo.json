@@ -1,0 +1,10 @@
+{
+  "firstName": "Peter",
+  "lastName": "Sharma",
+  "address": "#26,Sohana",
+  "city": "Mohali",
+  "state": "Punjab",
+  "zipCode": "160601",
+  "ssn": "12345",
+  "errorMessage": "The customer information provided could not be found."
+}

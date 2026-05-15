@@ -1,0 +1,15 @@
+{
+  "firstName": "Sahil",
+  "lastName": "Sharma",
+  "address": "#26,Sohana",
+  "city": "Mohali",
+  "state": "Punjab",
+  "zipCode": "160601",
+  "phone": "9876543210",
+  "ssn": "12345",
+  "username": "sahil123",
+  "password": "pass123",
+  "expectedTitle": "ParaBank | Customer Created",
+  "expectedSuccessMessage": "Your account was created successfully. You are now logged in.",
+  "expectedAlreadyRegisteredMessage":"This username already exists."
+}
